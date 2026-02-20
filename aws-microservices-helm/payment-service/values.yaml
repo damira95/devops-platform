@@ -1,0 +1,7 @@
+image:
+  repository: ""
+  tag: ""
+replicaCount: 1
+service:
+  type: ClusterIP
+  port: 80
